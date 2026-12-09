@@ -1,20 +1,20 @@
 {
-  "name": "moderngl_window",
-  "package": "moderngl-window",
-  "version": "1.0.0",
-  "title": "مكتبة moderngl_window — مكتبة moderngl_window للغة APL للغة APL",
-  "description": "مكتبة moderngl_window للغة APL. كلمات عربية للغة APL تلف حزمة moderngl_window.",
-  "entry": "moderngl_window_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "moderngl-window"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "moderngl_window"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-moderngl_window"
+ "name": "moderngl_window",
+ "package": "moderngl-window",
+ "version": "1.0.0",
+ "title": "مكتبة moderngl_window للغة APL",
+ "description": "مكتبة moderngl_window للغة APL. كلمات عربية للغة APL تلف حزمة moderngl_window.",
+ "entry": "moderngl_window_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "moderngl-window"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "moderngl_window"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-moderngl_window"
 }
